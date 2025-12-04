@@ -1,5 +1,5 @@
 {
-  "name": "@gentoro/mcp-nodejs-server",
+  "name": "@iflow-mcp/mcp-nodejs-server",
   "version": "0.0.7",
   "type": "module",
   "bin": {

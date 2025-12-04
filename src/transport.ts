@@ -1,5 +1,6 @@
 import {SdkConfig, Transport} from "./types.js";
 import axios, {AxiosInstance} from "axios";
+import https from "https";
 import {
     ErrorCode,
     JSONRPCErrorSchema,
@@ -16,7 +17,8 @@ export class HttpTransport implements Transport {
             baseURL: config.baseUrl + '/bornio/v1/agents/' + config.bridgeUid,
             headers: {
                 'X-API-Key': config.apiKey,
-            }
+            },
+            httpsAgent: new https.Agent({ rejectUnauthorized: false })
         });
     }
 
